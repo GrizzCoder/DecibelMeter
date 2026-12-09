@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 内层表盘暗色底盘 -->
+    <path
+        android:fillColor="#111822"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"
+        android:strokeWidth="1.2"
+        android:strokeColor="#253244" />
+
+    <!-- 底层深色圆弧轨道（240°） -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34.08,65.50 A23,23 0 1,1 73.92,65.50"
+        android:strokeWidth="4.4"
+        android:strokeColor="#1E293B"
+        android:strokeLineCap="round" />
+
+    <!-- 安全绿区段（150° -> 280°） -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34.08,65.50 A23,23 0 0,1 57.99,31.35"
+        android:strokeWidth="4.4"
+        android:strokeColor="#22C55E"
+        android:strokeLineCap="round" />
+
+    <!-- 提醒黄区段（280° -> 325°） -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M57.99,31.35 A23,23 0 0,1 72.84,40.81"
+        android:strokeWidth="4.4"
+        android:strokeColor="#F59E0B"
+        android:strokeLineCap="butt" />
+
+    <!-- 警告红区段（325° -> 390°） -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M72.84,40.81 A23,23 0 0,1 73.92,65.50"
+        android:strokeWidth="4.4"
+        android:strokeColor="#EF4444"
+        android:strokeLineCap="round" />
+
+    <!-- 精密刻度点缀 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38.4,63.0 L40.6,61.7 M36.0,54.0 L38.5,54.0 M38.4,45.0 L40.6,46.3 M45.0,38.4 L46.3,40.6 M54.0,36.0 L54.0,38.5 M63.0,38.4 L61.7,40.6 M69.6,45.0 L67.4,46.3 M72.0,54.0 L69.5,54.0 M69.6,63.0 L67.4,61.7"
+        android:strokeWidth="1.2"
+        android:strokeColor="#94A3B8"
+        android:strokeLineCap="round" />
+
+    <!-- 仪表指针（指向右上动态读数位置） -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M63.50,37.55 L52.44,53.10 L51.50,58.33 L55.56,54.90 Z" />
+
+    <!-- 中心枢轴外环与亮绿核心 -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M54,54m-4.2,0a4.2,4.2 0,1 1,8.4 0a4.2,4.2 0,1 1,-8.4 0" />
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M54,54m-2.1,0a2.1,2.1 0,1 1,4.2 0a2.1,2.1 0,1 1,-4.2 0" />
+
+    <!-- 底部开口处极简声波指示条 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M48.5,69.5 L48.5,66.5 M51.2,71.0 L51.2,65.0 M54.0,72.2 L54.0,63.8 M56.8,71.0 L56.8,65.0 M59.5,69.5 L59.5,66.5"
+        android:strokeWidth="1.5"
+        android:strokeColor="#22C55E"
+        android:strokeLineCap="round" />
+</vector>
